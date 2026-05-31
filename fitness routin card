@@ -1,0 +1,115 @@
+<html>
+<head>
+  <title>my fitness routine cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: blue;
+      color:orange;
+    }
+    h1 {
+      text-align: center;
+      color:bloak;
+    }
+    .intro {
+      width: 800px;
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px solid matt rgba(0, 0, 0, 0.107);
+      background-color:red;
+    }
+    .routine-card {
+      width: 250px;
+      height: 260px;
+      float: left;
+      margin: 20px;
+      padding: 18px;
+      border: 3px solid aqua ;
+      background-color: purple;
+    }
+    .routine-card h2 {
+      color: darkblue;
+      font-size: 22px;
+    }
+    .routine-card p {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .time {
+      color: yellow;
+      font-weight: bold;
+    }
+    .clear-section {
+      clear: both;
+    }
+    .note {
+      width: 800px;
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px dotted orange;
+      background-color: rgb(218, 13, 139);
+    }
+  </style>
+</head>
+<body>
+  <h1>my athletic fitness routine </h1>
+  <div class="intro">
+    <p>
+      this page shows a simple weekly fitness routine. Each card has its own
+      content area, padding, border, and margin.
+    </p>
+  </div>
+  <div class="routine-card">
+    <h2>warmup</h2>
+    <p>
+      start the workout with wamup has many benifit like it reduces risk of injury
+    </p>
+    <p class="time">time: 10 minutes</p>
+  </div>
+  <div class="routine-card">
+    <h2>cardio workout</h2>
+    <p>
+      doing indoor cycleing helps to improve stamina and help loose calories cery fast than walking and running it helps
+      badminton players to move quick- and play long rallies.
+    </p>
+    <p class="time">time: 1 hr </p>
+  </div>
+  <div class="routine-card">
+    <h2>strength training</h2>
+    <p>
+      practiceing goblin squats with weighted dumbles , benchpresing helps lats and shoulders for many sports like
+      powerfull smashes which can reach up to the speed of
+    <h1>565km/hr </h1>
+    </p>
+    <p class="time">time: 30 min minutes</p>
+  </div>
+  <div class="clear-section"></div>
+  <div class="routine-card">
+    <h2>recovery time </h2>
+    <p>
+      taking ice bath helps to speed up recovery and improves better blood circulation.
+    </p>
+    <p class="time">time: 10 minutes</p>
+  </div>
+  <div class="routine-card">
+    <h2>evening badminton/football/basket ball </h2>
+    <p>
+      go for improving aglity and helps to live longer and healthy life style .
+    </p>
+    <p class="time">time: 1hr</p>
+  </div>
+  <div class="routine-card">
+    <h2>rest and hydrate</h2>
+    <p>
+      drink electrolytes ,createan,protean shake and water to stay hydrated.
+    </p>
+    <p class="time">time: 15 minutes</p>
+  </div>
+  <div class="clear-section"></div>
+  <div class="note">
+    <p>
+      fitness tip: consistency matter more than intencety.
+    </p>
+  </div>
+</body>
+</html>
